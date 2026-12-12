@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salt &amp; Cinder — a tidebound roguelike deckbuilder</title>
+<meta name="description" content="Cross the drowned causeway: build a deck, ride the tide, and silence Vesskar, the Drowned Choir. A complete roguelike deckbuilder in one page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%82%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sea" aria-hidden="true">
+  <div class="moon"></div>
+  <svg class="skyline" viewBox="0 0 1280 300" preserveAspectRatio="none">
+    <path d="M0 300 L0 190 L70 190 L70 120 L120 120 L120 205 L210 205 L210 90 L250 60 L290 90 L290 215 L390 215 L390 140 L470 140 L470 220 L580 220 L580 110 L620 78 L660 110 L660 225 L770 225 L770 150 L850 150 L850 218 L950 218 L950 100 L990 68 L1030 100 L1030 212 L1130 212 L1130 135 L1210 135 L1210 200 L1280 200 L1280 300 Z"/>
+  </svg>
+  <div class="waves"></div>
+</div>
+<main id="app" aria-live="polite"></main>
+<div id="floaters" aria-hidden="true"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
